@@ -40,7 +40,7 @@ Tools: `get_street_rate`, `get_rate_history`, `list_currencies`, `get_integratio
 `get_fx_events`, `get_hourly`, `get_rail_health`, `get_rail_incidents`, `get_unmet_demand`, `get_usdt_liquidity`,
 `get_news_sentiment`, `get_rate_stack`, `get_corridor`, `get_integration_turkey`,
 `get_street_rates_for_people_b2c`, `get_other_american_samoa`, `get_integration_united_arab_emirates`,
-`get_methodology`, `request_free_key`. Resources: `empulse://methodology`,
+`get_demand_calendar`, `get_methodology`, `request_free_key`. Resources: `empulse://methodology`,
 `empulse://coverage`, `empulse://pricing`. Every answer carries `source`, `as_of`, `confidence` and a ready
 `citation`. Full description: https://empulse.ai/llms.txt · API docs: https://api.empulse.ai/docs
 
