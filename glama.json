@@ -9,5 +9,6 @@
     "transport": "streamable-http"
   },
   "categories": ["finance", "data", "research"],
+  "examplePrompts": ["What is the dollar rate on the street in Cairo today?", "How many Egyptian pounds do I get for $100 on the street and at the official rate?", "How did the Nigerian naira change this week, and why?"],
   "tags": ["exchange-rates", "emerging-markets", "fx", "street-rate", "parallel-market", "usdt"]
 }
