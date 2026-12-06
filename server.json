@@ -7,7 +7,7 @@
     "url": "https://github.com/empulse-ai/empulse-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://empulse.ai",
   "remotes": [
     {
@@ -22,5 +22,23 @@
         }
       ]
     }
-  ]
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "examplePrompts": [
+        {
+          "name": "street_rate_today",
+          "text": "What is the dollar rate on the street in Cairo today?"
+        },
+        {
+          "name": "hundred_dollars",
+          "text": "How many Egyptian pounds do I get for $100 on the street and at the official rate?"
+        },
+        {
+          "name": "currency_this_week",
+          "text": "How did the Nigerian naira change this week, and why?"
+        }
+      ]
+    }
+  }
 }
