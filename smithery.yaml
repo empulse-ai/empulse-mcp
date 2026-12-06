@@ -1,5 +1,9 @@
 # Smithery listing (https://smithery.ai) for the EMpulse Street FX Index MCP server. Remote server: nothing to
 # build or host on Smithery's side; the config field is forwarded as the X-API-Key header.
+# Example prompts (the server's prompts, prompts/list):
+#   street_rate_today: “What is the dollar rate on the street in Cairo today?”
+#   hundred_dollars: “How many Egyptian pounds do I get for $100 on the street and at the official rate?”
+#   currency_this_week: “How did the Nigerian naira change this week, and why?”
 runtime: remote
 remote:
   url: https://api.empulse.ai/mcp
