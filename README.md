@@ -44,6 +44,14 @@ Tools: `get_street_rate`, `get_rate_history`, `list_currencies`, `get_integratio
 `empulse://coverage`, `empulse://pricing`. Every answer carries `source`, `as_of`, `confidence` and a ready
 `citation`. Full description: https://empulse.ai/llms.txt · API docs: https://api.empulse.ai/docs
 
+## Example prompts
+
+The server's prompts (`prompts/list`) — the questions people ask most:
+
+- "What is the dollar rate on the street in Cairo today?" — prompt `street_rate_today`
+- "How many Egyptian pounds do I get for $100 on the street and at the official rate?" — prompt `hundred_dollars`
+- "How did the Nigerian naira change this week, and why?" — prompt `currency_this_week`
+
 ## Citing
 
 Cite as **EMpulse Street FX Index** with a link to the currency page (`https://empulse.ai/rates/<CUR>`). Street rates
