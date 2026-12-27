@@ -37,7 +37,7 @@ independent public market sources, with a confidence class and the number of sou
 
 Tools: `get_street_rate`, `get_rate_history`, `list_currencies`, `get_integration_afghanistan`,
 `get_official_vs_street`, `get_stress_signals`,
-`get_fx_events`, `get_hourly`, `get_rail_health`, `get_rail_incidents`, `get_unmet_demand`, `get_usdt_liquidity`,
+`get_fx_events`, `get_why`, `get_expected`, `get_hourly`, `get_rail_health`, `get_rail_incidents`, `get_unmet_demand`, `get_usdt_liquidity`,
 `get_news_sentiment`, `get_rate_stack`, `get_corridor`, `get_integration_turkey`,
 `get_street_rates_for_people_b2c`, `get_other_american_samoa`, `get_integration_united_arab_emirates`,
 `get_demand_calendar`, `get_methodology`, `request_free_key`. Resources: `empulse://methodology`,
